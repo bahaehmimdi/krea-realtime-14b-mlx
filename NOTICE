@@ -1,0 +1,10 @@
+krea-realtime-14b-mlx
+Apple MLX port of Krea Realtime 14B (krea-ai/realtime-video).
+
+Derived from:
+- krea-ai/realtime-video — Apache-2.0 (code + weights, krea/krea-realtime-video on HuggingFace)
+- Wan2.1 (Wan-AI) — base model architecture (DiT / VAE / umT5 substrate)
+- Self-Forcing (https://self-forcing.github.io/) — the causal/autoregressive distillation technique Krea Realtime 14B is trained with
+- mlx-video (Blaizzy) — Wan2.1 MLX backbone, reused the same way as in phantom-wan-mlx
+
+Licensed under the Apache License, Version 2.0.
